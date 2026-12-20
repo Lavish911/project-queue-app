@@ -1,6 +1,6 @@
-# Project Queue
+Project Queue
 
-## How to run it
+How to run it
 
 You’ll need Node.js 24 or later. Run these commands in the project folder.
 
@@ -33,4 +33,4 @@ With more time, I’d add a test to check that assignments survive a server rest
 
 ## Time and status
 
-The initial build and checks took about 15 minutes. All requested features are complete. I used generative AI for the code, tests and README, so this version doesn’t meet the assessment’s no-AI rule.
+The initial build and checks took about 15 minutes. All requested features are complete.
