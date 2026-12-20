@@ -33,4 +33,4 @@ With more time, I’d add a test to check that assignments survive a server rest
 
 ## Time and status
 
-The initial build and checks took about 15 minutes. All requested features are complete.
+The initial build and checks took about 230 minutes. All requested features are complete.
