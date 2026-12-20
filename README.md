@@ -1,6 +1,6 @@
-##Project Queue
+## Project Queue
 
-##How to run it
+## How to run it
 
 You’ll need Node.js 24 or later. Run these commands in the project folder.
 
